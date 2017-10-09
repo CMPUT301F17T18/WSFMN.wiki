@@ -34,8 +34,8 @@ Open:
 Issues:  
 
 **AddNewHabit**  
-User Intention (Habit Planner)	_System Responsibility_  
-User initiates adding new habit  
+**User Intention (Habit Planner)**	_System Responsibility_  
+**User initiates adding new habit**  
 _Request the details of the new habit_  
-User will supply the habit details  
+**User will supply the habit details**  
 _Check constrains on the details and store the new habit_ 
