@@ -7,7 +7,9 @@ Postcondition: On success, a new habit is added to Habit Tracker
 
 
 Basic Flow:  
-Habit Planner chooses AddNewHabit  
+Habit Planner chooses AddNewHabit
+
+
 System prompts Habit Planner to enter the habit details (precondition values)  
 System checks uniqueness of habit title  
 System stores the new habit  
