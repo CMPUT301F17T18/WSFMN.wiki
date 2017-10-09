@@ -13,7 +13,7 @@ Habit Planner chooses AddNewHabit
 System prompts Habit Planner to enter the habit details (precondition values)  
 System checks uniqueness of habit title  
 System stores the new habit  
-Goto the habit list  
+Go to the habit day planner // Edited by Fredric (was Goto the habit list)
 
 Exceptions:
 Habit Planner does not enter a title
