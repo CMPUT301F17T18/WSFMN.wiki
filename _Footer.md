@@ -1,0 +1,6 @@
+### Team 18 (Alphabetically)  
+* Musaed Alsobaie (Musaed)
+* Siddhant Khanna (Sid)
+* Wei Li (Wei)
+* Nicholas Mayne (Nick)
+* Fredric Mendi (Fredric)
