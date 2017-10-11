@@ -1,8 +1,8 @@
-# Habit Tracker
+## Habit Tracker
 An android app for tracking and sharing your good habits!
 ***
 
-## Development
+### Development
 [User Stories](https://github.com/CMPUT301F17T18/WSFMN/wiki/User-Stories)  
 [Use Cases](https://github.com/CMPUT301F17T18/WSFMN/wiki/Use-Cases)  
 [UI Mockup](https://github.com/CMPUT301F17T18/WSFMN/wiki/UI-Mockup)  
@@ -13,4 +13,9 @@ An android app for tracking and sharing your good habits!
 
 
 ***
-Team 18 (Alphabetically): Musaed Alsobaie (Musaed), Siddhant Khanna (Sid), Wei Li (Wei), Nicholas Mayne (Nick), Fredric Mendi (Fredric).
+Team 18 (Alphabetically):  
+* Musaed Alsobaie (Musaed)
+* Siddhant Khanna (Sid)
+* Wei Li (Wei)
+* Nicholas Mayne (Nick)
+* Fredric Mendi (Fredric)
