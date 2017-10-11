@@ -13,7 +13,7 @@ An android app for tracking and sharing your good habits!
 
 
 ***
-Team 18 (Alphabetically):  
+### Team 18 (Alphabetically)  
 * Musaed Alsobaie (Musaed)
 * Siddhant Khanna (Sid)
 * Wei Li (Wei)
