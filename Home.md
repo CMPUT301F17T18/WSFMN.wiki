@@ -1,5 +1,5 @@
 ## Habit Tracker
-An android app for tracking and sharing your good habits.
+An android app for tracking and sharing your habits.
 ***
 
 ### Development
