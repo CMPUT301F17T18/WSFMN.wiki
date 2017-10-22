@@ -7,7 +7,7 @@ An android app for tracking and sharing your habits.
 2. [Use Cases](https://github.com/CMPUT301F17T18/WSFMN/wiki/2.-Use-Cases)  
 3. [UI Mockup](https://github.com/CMPUT301F17T18/WSFMN/wiki/3.-UI-Mockup)  
 4. [Storyboard](https://github.com/CMPUT301F17T18/WSFMN/wiki/4.-Storyboard)
-5. [UML Diagram] (https://github.com/CMPUT301F17T18/WSFMN/wiki/10._UMLdiagram)
+5. [UML Diagram](https://github.com/CMPUT301F17T18/WSFMN/wiki/10.-UMLdiagram)
 6. [Release Plan](https://github.com/CMPUT301F17T18/WSFMN/wiki/5.-Release-Plan)  
 7. [Glossary](https://github.com/CMPUT301F17T18/WSFMN/wiki/6.-Glossary)  
 8. [Information Sources](https://github.com/CMPUT301F17T18/WSFMN/wiki/7.-Information-Sources)  
